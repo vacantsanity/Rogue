@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 25
+  productGUID: a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  AndroidEnableSustainedPerformanceMode: 0
+  defaultScreenOrientation: 1
+  targetDevice: 2
+  useOnDemandResources: 0
+  accelerometerFrequency: 60
+  companyName: VacantSanity
+  productName: Rogue Dice Dungeon
+  defaultCursor: {fileID: 0}
+  cursorHotspot: {x: 0, y: 0}
+  m_SplashScreenBackgroundColor: {r: 0.1, g: 0.08, b: 0.18, a: 1}
+  m_ShowUnitySplashScreen: 1
+  m_SplashScreenOverlayOpacity: 1
+  m_SplashScreenAnimation: 1
+  m_SplashScreenLogoStyle: 1
+  m_SplashScreenDrawMode: 0
+  m_SplashScreenBackgroundAnimationZoom: 1
+  m_SplashScreenLogoAnimationZoom: 1
+  m_SplashScreenBackgroundLandscapeAspect: 1
+  m_SplashScreenBackgroundPortraitAspect: 1
+  m_VirtualTexturingSupportEnabled: 0
+
+  # ── Mobile Rendering ──
+  defaultScreenWidth: 1080
+  defaultScreenHeight: 1920
+  defaultScreenWidthWeb: 1080
+  defaultScreenHeightWeb: 1920
+  m_StereoRenderingPath: 0
+  m_ActiveColorSpace: 1  # Linear
+  m_SpriteBatchVertexThreshold: 300
+
+  # ── iOS Settings ──
+  iPhoneSdkVersion: 0  # Device SDK
+  iOSTargetOSVersionString: 15.0
+  targetIOSGraphics: -1
+  iPhoneScriptCallOptimization: 0
+  ForceIOSSpeakersWhenRecording: 0
+  iOSLaunchScreenType: 0
+  appleDeveloperTeamID:
+  iOSManualSigningProvisioningProfileID:
+  iOSManualSigningProvisioningProfileType: 0
+  appleEnableAutomaticSigning: 1
+  iOSRequireARKit: 0
+  iOSAutomaticallyDetectAndAddCapabilities: 1
+  appleEnableProMotion: 1
+  iOSStatusBarStyle: 0
+  iOSAllowHTTPDownload: 1
+  iOSAppInBackgroundBehavior: 0
+  iOSShowActivityIndicatorOnLoading: -1
+
+  # ── Android Settings ──
+  AndroidTargetSdkVersion: 34
+  AndroidMinSdkVersion: 24
+  AndroidPreferredInstallLocation: 1
+  aotOptions:
+  stripEngineCode: 1
+  AndroidBuildSystem: 0  # Gradle
+  AndroidSplashScreenScale: 0
+  androidSplashScreen: {fileID: 0}
+  AndroidKeystoreName:
+  AndroidKeyaliasName:
+  AndroidBuildApkPerCpuArchitecture: 0
+  AndroidTVCompatibility: 0
+  AndroidIsGame: 1
+  AndroidEnableTango: 0
+  androidEnableBanner: 1
+  m_AndroidBanners: []
+  androidGamepadSupportLevel: 0
+  AndroidTargetArchitectures: 3  # ARMv7 + ARM64
+  AndroidUseAPKExpansionFiles: 0
+  AndroidBlitType: 0
+  AndroidValidateAppBundleSize: 1
+  AndroidAppBundleSizeToValidate: 150
+  m_BuildTargetIcons: []
+  m_BuildTargetPlatformIcons: []
+  m_BuildTargetBatching: []
+
+  # ── Graphics ──
+  m_GraphicsAPIs:
+    Android:
+      - 15  # OpenGLES3
+      - 11  # Vulkan
+    iOS:
+      - 16  # Metal
+
+  # ── Quality ──
+  resizableWindow: 0
+  fullscreenMode: 1
+  visibleInBackground: 1
+  allowFullscreenSwitch: 0
+
+  # ── Scripting ──
+  scriptingDefineSymbols:
+    Android: MOBILE_BUILD
+    iOS: MOBILE_BUILD
+  additionalIl2CppArgs:
+  scriptingRuntimeVersion: 1  # .NET Standard 2.1
+  gcIncremental: 1
+  apiCompatibilityLevelPerPlatform:
+    Android: 6
+    iPhone: 6
+  m_RenderingPath: 1
+  m_MobileRenderingPath: 1
+
+  # ── Bundle Identifier ──
+  applicationIdentifier:
+    Android: com.vacantsanity.roguedicedungeon
+    iPhone: com.vacantsanity.roguedicedungeon
+  buildNumber:
+    Standalone: 0
+    iPhone: 1
+    Android: 1
+  bundleVersion: 2.0.0
+  preloadedAssets: []
+
+  # ── Input ──
+  m_ActiveInputHandler: 2  # Both old + new input system
